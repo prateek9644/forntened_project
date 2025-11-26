@@ -1,2 +1,3 @@
 # forntened_project
 this is my first repo...
+author prateek patel
